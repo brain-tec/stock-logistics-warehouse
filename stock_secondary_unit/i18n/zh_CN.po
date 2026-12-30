@@ -17,6 +17,11 @@ msgstr ""
 "X-Generator: Weblate 3.8\n"
 
 #. module: stock_secondary_unit
+#: model_terms:ir.ui.view,arch_db:stock_secondary_unit.product_view_kanban_catalog
+msgid "<span class=\"mx-1\">/</span>"
+msgstr ""
+
+#. module: stock_secondary_unit
 #: model_terms:ir.ui.view,arch_db:stock_secondary_unit.product_form_view_procurement_button
 #: model_terms:ir.ui.view,arch_db:stock_secondary_unit.product_template_form_view_procurement_button
 msgid "<span class=\"o_stat_text\">Secondary Unit</span>"
@@ -45,6 +50,15 @@ msgstr "产品移动（库存移动行）"
 #. module: stock_secondary_unit
 #: model:ir.model,name:stock_secondary_unit.model_product_product
 msgid "Product Variant"
+msgstr ""
+
+#. module: stock_secondary_unit
+#. odoo-python
+#: code:addons/stock_secondary_unit/models/product_template.py:0
+msgid ""
+"Product variants have distinct second units for inventory:\n"
+"{secondary_uom}\n"
+"All variants will be written with the new one"
 msgstr ""
 
 #. module: stock_secondary_unit
@@ -108,6 +122,12 @@ msgid ""
 "This is the quantity of product that is planned to be moved.Lowering this "
 "quantity does not generate a backorder.Changing this quantity on assigned "
 "moves affects the product reservation, and should be done with care."
+msgstr ""
+
+#. module: stock_secondary_unit
+#. odoo-python
+#: code:addons/stock_secondary_unit/models/product_template.py:0
+msgid "Warning"
 msgstr ""
 
 #~ msgid "Product Template"
